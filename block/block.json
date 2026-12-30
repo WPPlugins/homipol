@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "homipol/search",
+	"version": "1.0.0",
+	"title": "Homipol flyer deals search",
+	"category": "widgets",
+	"icon": "search",
+	"description": "Search box for current promotions from Polish store flyers.",
+	"keywords": [ "promotions", "flyers", "deals", "promocje", "gazetki" ],
+	"textdomain": "homipol",
+	"attributes": {
+		"theme": {
+			"type": "string",
+			"enum": [ "auto", "light", "dark" ],
+			"default": "auto"
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"render": "file:./render.php"
+}
